@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f6f2">
-<title>NexusShop — Discover your next favourite</title>
+<title>Tarunshop — Discover your next favourite</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
@@ -63,7 +63,7 @@ html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 </style>
 </head>
 <body>
-<div class="announcement" role="region" aria-label="First order promotion"><span class="offer-kicker">NACHINDI KONNUKONI MONEY PAY CHESEY</span><strong class="offer-headline">GET <span>70% OFF</span></strong><a class="offer-cta" href="#products">SHOP THE OFFER <i class="fa-solid fa-arrow-right"></i></a><span class="offer-fineprint">Your first NexusShop order · Limited-time welcome offer</span></div>
+<div class="announcement" role="region" aria-label="First order promotion"><span class="offer-kicker">NACHINDI KONNUKONI MONEY PAY CHESEY RAAAA</span><strong class="offer-headline">GET <span>70% OFF</span></strong><a class="offer-cta" href="#products">SHOP THE OFFER <i class="fa-solid fa-arrow-right"></i></a><span class="offer-fineprint">Your first NexusShop order · Limited-time welcome offer</span></div>
 <header><div class="container header">
 <button class="icon-btn menu" id="menuToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
 <a class="brand" href="#top"><i class="fa-solid fa-n"></i><span>Nexus<em>Shop.</em></span></a>
